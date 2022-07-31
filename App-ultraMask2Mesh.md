@@ -40,9 +40,9 @@ _ultraMask2Mesh_ __primarily__ produces a __high-fidelity, optimized, and two-ma
 
 * `--prefix` &nbsp; 
         A file prefix that will be used to label the generated files. 
-        If this prefix is not given by the user, the base name of the input file will be considered to label all the output artifacts. 
-        For example, if the input morphology name is `neuron1.h5`, the resulting mesh should be labeled `neuron1.obj`. 
-        If a prefix is given, for example `--prefix cortical_neuron`, the resulting mesh will be labeled `cortical_neuron.obj`.   
+        If this prefix is not given by the user, the base name of the input directory will be considered to label all the output artifacts. 
+        For example, if the input directory name is `neuron-mask`, the resulting mesh should be labeled `neuron-mask-*.obj`. 
+        If a prefix is given, for example `--prefix cortical_neuron`, the resulting mesh will be labeled `cortical_neuron-*.obj`.   
 
 ## Volume-related Arguments 
 
@@ -57,14 +57,6 @@ _ultraMask2Mesh_ __primarily__ produces a __high-fidelity, optimized, and two-ma
         solid voxelization along the three main axes of the volume to avoid filling
         any loops in the morphology.
         By default, the Z-axis solid voxelization is applied ONLY if the `--solid` flag is set.
-
-* `--bounds-file` &nbsp;
-        A file that defines the bounding box or region of interest (ROI) that will be voxelized and meshed.
-        This option is used to select a specifc ROI from the space to voxelize. 
-        This is a single-line ASCII file that contains pMin and pMax of the ROI in the following format `X_MIN Y_MIN Z_MIN X_MAX Y_MAX Z_MAX`. 
-
-* `--edge-gap` &nbsp;
-        Some little extra space (in percentage of the total bounding box the input astrocyte) to avoid edges intersection. The default value is __0.05__.
 
 ## Volume Projection Arguments 
 
