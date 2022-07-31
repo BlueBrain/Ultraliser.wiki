@@ -1,4 +1,4 @@
-# About 
+# About the Application
 
 [_ultraNeuroMorpho2Mesh_](App-ultraNeuroMorpho2Mesh) reconstructs high fidelity and geometrically realistic __two manifold watertight__ surface mesh models of neurons from their input morphology skeletons.
 In this page, we will present a few examples that demonstrate how to use the application.

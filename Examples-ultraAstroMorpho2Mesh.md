@@ -1,4 +1,4 @@
-# About 
+# About the Application
 
 [_ultraAstroMorpho2Mesh_](App-ultraAstroMorpho2Mesh) reconstructs __two-manifold watertight__ surface mesh models of astroglial cells from their input morphology skeletons that are either stored in [__SWC__](http://www.neuronland.org/NLMorphologyConverter/MorphologyFormats/SWC/Spec.html) or __H5__ file formats.
 In this page, we will provide some examples that would demonstrate how to use the application. 

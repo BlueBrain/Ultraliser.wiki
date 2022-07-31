@@ -1,4 +1,4 @@
-# About 
+# About the Application
 
 In this page, we will present several examples of _ultraMesh2Mesh_ using different input and output arguments. 
 

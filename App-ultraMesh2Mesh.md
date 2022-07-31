@@ -1,4 +1,5 @@
 # About the Application
+
 _ultraMesh2Mesh_ generates watertight surface mesh models from non-watertight [polygonal soups](https://en.wikipedia.org/wiki/Polygon_soup). The resulting mesh can be optimized to produce a smooth and continuous surface with high fidelity topology and resonable [tessellation](https://en.wikipedia.org/wiki/Tessellation_(computer_graphics)) as shown in __Figure 1__. 
 
 <figure>
